@@ -2,6 +2,8 @@
 
 Current release: `v0.1.0`. Versions follow rex-core's rule: [RELEASING.md](https://github.com/bric-digital/rex-core/blob/main/RELEASING.md).
 
+Older tags: `v1.0.0` to `v1.1.3` and `v2.0.0` predate rex-core's versioning rule and are older than `v0.1.0`, so the highest tag number is not the latest release. Compare tags by date, not by number. Later releases skip any version an older tag already uses, because tags are never moved.
+
 REX module that records every http and https visit after install, in the same structure as a `rex-history-visit`, so browsing before and after the install date lines up in one analysis.
 
 **Current release: none yet for rex-browsing.** The last release under the old name, rex-visit-graph, was `v2.0.0`. Once `v3.0.0` is cut, pin it:
